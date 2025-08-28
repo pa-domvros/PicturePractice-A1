@@ -1,0 +1,83 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Picture-based EFL Workbook — Index</title>
+<style>
+  :root{
+    --ink:#111827; --muted:#6b7280; --card:#ffffff; --accent:#0ea5e9;
+    --bg:#f7fafc;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif; color:var(--ink); background:var(--bg);}
+  .hero{
+    position:relative; min-height:50vh; display:grid; place-items:center;
+    background:url('city.jpg') center/cover no-repeat;
+    isolation:isolate;
+  }
+  .hero::after{
+    content:""; position:absolute; inset:0; background:rgba(0,0,0,.35); z-index:0;
+  }
+  .hero-inner{position:relative; z-index:1; text-align:center; color:#fff; padding:24px}
+  h1{margin:0 0 8px; font-size:clamp(26px,4.5vw,48px); letter-spacing:.5px}
+  .subtitle{margin:6px auto 12px; max-width:900px; color:#e5e7eb; font-size:clamp(14px,2.2vw,18px)}
+  .credit{margin-top:10px; font-weight:600; color:#fffbeb; background:rgba(245,158,11,.15); border:1px solid rgba(245,158,11,.45); padding:8px 12px; border-radius:12px; display:inline-block}
+  .container{max-width:1100px; margin:0 auto; padding:20px 16px 40px}
+  .grid{display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+  .card{
+    background:var(--card); border:1px solid #e5e7eb; border-radius:16px; overflow:hidden;
+    box-shadow:0 6px 24px rgba(0,0,0,.06); display:flex; flex-direction:column;
+  }
+  .card h2{font-size:20px; margin:14px 16px 0}
+  .card p{margin:8px 16px 16px; color:var(--muted)}
+  .card a{
+    display:block; margin:0 16px 16px; padding:10px 12px; text-align:center;
+    border-radius:12px; background:var(--accent); color:#fff; text-decoration:none; font-weight:700;
+    box-shadow:0 6px 16px rgba(14,165,233,.35);
+  }
+  .card a:hover{filter:brightness(.95)}
+  footer{padding:18px 12px; text-align:center; color:var(--muted)}
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Picture-based EFL Workbook</h1>
+      <p class="subtitle">Interactive exercises for late beginner / early elementary learners. Choose a chapter to start.</p>
+      <div class="credit">✨✍️  ✍️✨</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <section class="card">
+        <h2>Chapter 1 — Home &amp; Around</h2>
+        <p>At home · Kitchen · Garden.</p>
+        <a href="Home & Around.html">Open chapter</a>
+      </section>
+
+      <section class="card">
+        <h2>Chapter 2 — Out &amp; About 1</h2>
+        <p>Travel · Country · Farm.</p>
+        <a href="Out & About 1.html">Open chapter</a>
+      </section>
+
+      <section class="card">
+        <h2>Chapter 3 — Out &amp; About 2</h2>
+        <p>Street · Park · School · Party.</p>
+        <a href="Out & About 2.html">Open chapter</a>
+      </section>
+
+      <section class="card">
+        <h2>Chapter 4 — Out &amp; About 3</h2>
+        <p>Toyshop · Hospital/Doctor · Shop.</p>
+        <a href="Out & About 3.html">Open chapter</a>
+      </section>
+    </div>
+  </main>
+
+  <footer>I✨✍️ Devised by Panagiotis Domvros, English and Drama Teacher, with material from Heather Amery, First Thousand Words In English Paperback (Usborne, 2013) ✍️✨.</footer>
+</body>
+</html>
